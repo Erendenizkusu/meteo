@@ -1,0 +1,7 @@
+# Normalize line endings
+* text=auto eol=lf
+*.bat text eol=crlf
+*.jar binary
+*.apk binary
+gradlew text eol=lf
+gradlew.bat text eol=crlf
