@@ -50,7 +50,13 @@ Then open in Android Studio and run on an emulator or device.
 
 ## Screenshots
 
-_Coming soon._
+<p align="center">
+  <img src="screenshots/03_weather.png" width="30%" alt="Weather forecast screen" />
+  &nbsp;
+  <img src="screenshots/02_search.png" width="30%" alt="City search screen" />
+  &nbsp;
+  <img src="screenshots/01_empty.png" width="30%" alt="Empty state" />
+</p>
 
 ## Tech stack
 
